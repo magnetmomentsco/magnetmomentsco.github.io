@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-04T07:32:47.992193+00:00",
+  "lastUpdated": "2026-12-04T20:22:26.623042+00:00",
   "shopifyDomain": "dbx3hf-qe.myshopify.com",
   "productCount": 4,
   "products": [
@@ -268,10 +268,10 @@
         "photo gifts"
       ],
       "availableForSale": true,
-      "totalInventory": -12,
+      "totalInventory": -13,
       "onlineStoreUrl": "https://magnetmomentsco.myshopify.com/products/2-5x3-5-custom-photo-magnets",
       "createdAt": "2026-09-06T18:44:28Z",
-      "updatedAt": "2026-11-21T21:38:37Z",
+      "updatedAt": "2026-12-04T16:46:07Z",
       "seo": {
         "title": "2.5x3.5 Custom Photo Magnets - Personalized Photo Gifts | Magnet Moments Co.",
         "description": "Turn your favorite photos into vibrant 2.5x3.5 custom magnets. Sets of 3, 6, 9, or 12. Perfect for fridges, gifts & any occasion. Fast shipping!"
@@ -350,7 +350,7 @@
               "currencyCode": "USD"
             },
             "availableForSale": true,
-            "quantityAvailable": -3
+            "quantityAvailable": -4
           },
           {
             "id": "gid://shopify/ProductVariant/54723057451374",
