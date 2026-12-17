@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-16T23:46:56.943414+00:00",
+  "lastUpdated": "2026-12-17T04:49:39.924862+00:00",
   "shopifyDomain": "dbx3hf-qe.myshopify.com",
   "productCount": 4,
   "products": [
@@ -30,10 +30,10 @@
         "Wedding Favors"
       ],
       "availableForSale": true,
-      "totalInventory": 467,
+      "totalInventory": 466,
       "onlineStoreUrl": "https://magnetmomentsco.myshopify.com/products/custom-photo-magnets",
       "createdAt": "2025-11-13T19:27:19Z",
-      "updatedAt": "2026-12-16T21:45:16Z",
+      "updatedAt": "2026-12-17T04:38:04Z",
       "seo": {
         "title": "2x2 Custom Photo Magnets - Personalized Fridge Magnets | Magnet Moments Co.",
         "description": "Turn your favorite photos into vibrant 2x2 custom magnets. Sets of 6, 9, or 12. Perfect for fridges, gifts & more. Fast shipping!"
@@ -132,7 +132,7 @@
               "currencyCode": "USD"
             },
             "availableForSale": true,
-            "quantityAvailable": 99
+            "quantityAvailable": 98
           }
         ]
       }
@@ -155,7 +155,7 @@
       "totalInventory": 391,
       "onlineStoreUrl": "https://magnetmomentsco.myshopify.com/products/custom-2-x-3-photo-magnets-set-of-6",
       "createdAt": "2026-01-21T05:02:27Z",
-      "updatedAt": "2026-12-08T06:09:11Z",
+      "updatedAt": "2026-12-17T04:38:08Z",
       "seo": {
         "title": "2x3 Custom Photo Magnets - Personalized Photo Gifts | Magnet Moments Co.",
         "description": "Turn your favorite photos into vibrant 2x3 custom magnets. Sets of 3, 6, 9, or 12. Perfect for fridges, gifts & any occasion. Fast shipping!"
@@ -271,7 +271,7 @@
       "totalInventory": -17,
       "onlineStoreUrl": "https://magnetmomentsco.myshopify.com/products/2-5x3-5-custom-photo-magnets",
       "createdAt": "2026-09-06T18:44:28Z",
-      "updatedAt": "2026-12-13T07:18:02Z",
+      "updatedAt": "2026-12-17T04:38:11Z",
       "seo": {
         "title": "2.5x3.5 Custom Photo Magnets - Personalized Photo Gifts | Magnet Moments Co.",
         "description": "Turn your favorite photos into vibrant 2.5x3.5 custom magnets. Sets of 3, 6, 9, or 12. Perfect for fridges, gifts & any occasion. Fast shipping!"
@@ -393,7 +393,7 @@
       "totalInventory": -1,
       "onlineStoreUrl": "https://magnetmomentsco.myshopify.com/products/2-25-round-custom-photo-magnets",
       "createdAt": "2026-05-15T00:13:44Z",
-      "updatedAt": "2026-11-11T01:38:33Z",
+      "updatedAt": "2026-12-17T04:38:10Z",
       "seo": {
         "title": "2.25\" Round Custom Photo Magnets - Handcrafted Photo Gifts | Magnet Moments Co.",
         "description": "Handcrafted 2.25\" round custom photo magnets with premium metal shell & Mylar cover. Perfect gifts for any occasion. Fast shipping!"
