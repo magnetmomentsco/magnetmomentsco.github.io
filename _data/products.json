@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-22T22:46:23.565116+00:00",
+  "lastUpdated": "2026-12-23T04:57:11.713633+00:00",
   "shopifyDomain": "dbx3hf-qe.myshopify.com",
   "productCount": 4,
   "products": [
@@ -30,10 +30,10 @@
         "Wedding Favors"
       ],
       "availableForSale": true,
-      "totalInventory": 465,
+      "totalInventory": 464,
       "onlineStoreUrl": "https://magnetmomentsco.myshopify.com/products/custom-photo-magnets",
       "createdAt": "2025-11-13T19:27:19Z",
-      "updatedAt": "2026-12-22T00:45:38Z",
+      "updatedAt": "2026-12-22T23:39:27Z",
       "seo": {
         "title": "2x2 Custom Photo Magnets - Personalized Fridge Magnets | Magnet Moments Co.",
         "description": "Turn your favorite photos into vibrant 2x2 custom magnets. Sets of 6, 9, or 12. Perfect for fridges, gifts & more. Fast shipping!"
@@ -112,7 +112,7 @@
               "currencyCode": "USD"
             },
             "availableForSale": true,
-            "quantityAvailable": 191
+            "quantityAvailable": 190
           },
           {
             "id": "gid://shopify/ProductVariant/53227461280110",
@@ -268,10 +268,10 @@
         "photo gifts"
       ],
       "availableForSale": true,
-      "totalInventory": -17,
+      "totalInventory": -18,
       "onlineStoreUrl": "https://magnetmomentsco.myshopify.com/products/2-5x3-5-custom-photo-magnets",
       "createdAt": "2026-09-06T18:44:28Z",
-      "updatedAt": "2026-12-17T04:38:11Z",
+      "updatedAt": "2026-12-22T23:39:27Z",
       "seo": {
         "title": "2.5x3.5 Custom Photo Magnets - Personalized Photo Gifts | Magnet Moments Co.",
         "description": "Turn your favorite photos into vibrant 2.5x3.5 custom magnets. Sets of 3, 6, 9, or 12. Perfect for fridges, gifts & any occasion. Fast shipping!"
@@ -340,7 +340,7 @@
               "currencyCode": "USD"
             },
             "availableForSale": true,
-            "quantityAvailable": -11
+            "quantityAvailable": -12
           },
           {
             "id": "gid://shopify/ProductVariant/54723057418606",
